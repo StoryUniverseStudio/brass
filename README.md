@@ -31,7 +31,7 @@ If your model has these point attributes, from 0 to 1, the brass responds to the
 | `cavity` | Dark pits |
 | `grime` | Dark tarnish in the corners. [Weathering](https://github.com/StoryUniverseStudio/weathering) can add it around nails |
 
-Notes for AI agents are in [AGENTS.md](AGENTS.md).
+Notes for AI agents are in [AGENTS.md](AGENTS.md). The version and texture sources are in [asset.json](asset.json), in a [format](https://github.com/StoryUniverseStudio/asset-format) that programs can read.
 
 ## Textures
 
@@ -59,4 +59,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.0.1:** adds asset.json, which lists the version and what this needs
 - **1.0.0:** first version
