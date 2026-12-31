@@ -1,23 +1,16 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "brass",
   "title": "Aged brass",
   "description": "A warm, handled brass material with uneven tarnish and small pits, for Blender and Cycles.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/brass",
-  "tags": [
-    "brass",
-    "metal",
-    "polished",
-    "tarnished"
-  ],
+  "tags": ["brass", "metal", "polished", "tarnished"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
-  },
+  "blender": {"tested": "5.3"},
   "sources": [
     {
       "title": "Metal 048 C",
@@ -26,5 +19,9 @@
       "license": "CC0-1.0",
       "download": "https://ambientcg.com/get?file=Metal048C_8K-JPG.zip"
     }
-  ]
+  ],
+  "interface": {
+    "offers": [{"name": "Aged brass", "kind": "material", "file": "Aged brass.blend", "attributes": ["cavity", "grime", "wear"]}],
+    "ready_made": [{"file": "Aged brass - 1K.blend", "level": "1K"}, {"file": "Aged brass - 4K.blend", "level": "4K"}]
+  }
 }
